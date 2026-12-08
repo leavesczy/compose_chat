@@ -46,7 +46,7 @@ jobs:
           echo "date_tag=$(date +'%Y.%m.%d')" >> $GITHUB_OUTPUT
 
       - name: create github release
-        uses: ncipollo/release-action@v1
+        uses: ncipollo/release-action@v1.21.0
         with:
           allowUpdates: true
           generateReleaseNotes: false
