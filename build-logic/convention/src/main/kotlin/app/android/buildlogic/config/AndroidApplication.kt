@@ -37,7 +37,7 @@ fun Project.configureAndroidApplication(applicationExtension: ApplicationExtensi
         }
         signingConfigs {
             create("release") {
-                storeFile = File(File(rootDir, "doc"), "key.jks")
+                storeFile = File(File(rootDir, "keystore"), "keystore.jks")
                 keyAlias = "leavesczy"
                 keyPassword = "123456"
                 storePassword = "123456"
